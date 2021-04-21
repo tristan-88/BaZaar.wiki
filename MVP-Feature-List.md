@@ -21,13 +21,13 @@
 
 ## Bonus Features
 
-### Bonus 1: Streaming
+### Bonus 1: Streaming Feature.
 
-### Bonus 2: Screen Share
+### Bonus 2: Screen Share capabilities.
 
-### Bonus 3: Have Audio Chat
+### Bonus 3: Have Audio Chat/voice channels.
 
-### Bonus 4: Nitro services
+### Bonus 4: Nitro boosted services.
 
 ### Bonus 5: Create a User page.
 
