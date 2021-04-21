@@ -11,8 +11,7 @@
 - Chat Feed
 - Voice or Text
 ## User Home
-- CRUD Friends
-- Friends Status
+- Friends
 - Direct Messages
 - Joined Servers
 ## Store
