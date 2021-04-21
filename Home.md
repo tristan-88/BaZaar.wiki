@@ -9,10 +9,10 @@
 ***
 [MVP Feature List](https://github.com/tristan-88/disChord/wiki/MVP-Feature-List)
 
-[Database Schema]()
+[Database Schema](https://github.com/tristan-88/disChord/wiki/Database-Schema)
 
-[Frontend-Routes]()
+[Frontend-Routes](https://github.com/tristan-88/disChord/wiki/Frontend-Routes)
 
-[API Documentation]()
+[API Documentation](https://github.com/tristan-88/disChord/wiki/Api-Routes)
 
-[User Stories]()
+[User Stories](https://github.com/tristan-88/disChord/wiki/User-Stories)
