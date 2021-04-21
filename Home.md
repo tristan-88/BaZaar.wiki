@@ -3,7 +3,7 @@
 # 🎼DisChord🎙
 
 # `About`
-> Created by [Drew Thurman](https://www.linkedin.com/in/drew-thurman/), [Nathanielal Ortega](https://www.linkedin.com/in/nathaniel-ortega-256673206/), [Tristan San Juan](https://github.com/tristan-88), and [Troy Dawson](https://www.linkedin.com/in/troyd41/). DisChord is a unique community based application that offers built in support for listening to music.
+> Created by [Drew Thurman](https://www.linkedin.com/in/drew-thurman/), [Nathaniel Ortega](https://www.linkedin.com/in/nathaniel-ortega-256673206/), [Tristan San Juan](https://github.com/tristan-88), and [Troy Dawson](https://www.linkedin.com/in/troyd41/). DisChord is a unique community based application that offers built in support for listening to music.
 
 
 ***
