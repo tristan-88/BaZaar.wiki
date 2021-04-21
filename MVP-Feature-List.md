@@ -7,28 +7,21 @@
   * Guests will have the ability to use a `Demo` feature to login and access all normal functionality of a registered user.
   * Will prompt guests to login or create an account if they attempt to post or answer questions. 
 
-### 3. Server
+### 3. Product Listings
   
-### 4. Channels within servers
+### 4. Shopping Cart
   
-### 5. Live Chat
+### 5. Comment/Reviews
 
-### 6. Direct Messaging via private servers/channels
+### 6. Basic Search
 
-### 7. Music BOT
  
 ****
 
 ## Bonus Features
 
-### Bonus 1: Streaming Feature.
+### Bonus 1: Categories
 
-### Bonus 2: Screen Share capabilities.
+### Bonus 2: Favorites
 
-### Bonus 3: Have Audio Chat/voice channels.
-
-### Bonus 4: Nitro boosted services.
-
-### Bonus 5: Create a User page.
-
-### Bonus 6: Create a splash page.
+### Bonus 3: Extended Search
