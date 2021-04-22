@@ -24,7 +24,7 @@
 
 ### 6. Basic Search
   * Users will be able to use the `search` function to look for an item or items corresponding to the typed letter or word.
-  * It can be done on the `Nav bar with a Search Bar`
+  * It can be done on the `Nav bar` with a `Search Bar`
  
 ****
 
