@@ -25,3 +25,5 @@
 ### Bonus 2: Favorites
 
 ### Bonus 3: Extended Search
+
+### Bonus 4: User Store Fronts
