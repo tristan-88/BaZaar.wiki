@@ -8,13 +8,23 @@
   * Will prompt guests to login or create an account if they attempt to post or answer questions. 
 
 ### 3. Product Listings
+  * Browser and Register users will have the ability to `see the listing` of the most recent products.
+  * When `clicking` on specific product they can `see ` further details, regarding those products.
   
 ### 4. Shopping Cart
-  
-### 5. Comment/Reviews
+  * Register users will have the ability to `add products` on their personal local carts.
+  * Users will be able to `increment or decrement` quantity of those products in the cart.
+  * Users will be able to `delete items` that had added in the cart.
+  * Users will be able to `check out` and buy the items that they have in the cart.
+
+### 5.Reviews
+  * Users will be `add a review` on a product(s) in their corresponding item page.
+  * Users will be able to `Edit or Delete` their own reviews.
+  * Users will be able to `see other people reviews` in their corresponding item pages.
 
 ### 6. Basic Search
-
+  * Users will be able to use the `search` function to look for an item or items corresponding to the typed letter or word.
+  * It can be done on the `Nav bar with a Search Bar`
  
 ****
 
