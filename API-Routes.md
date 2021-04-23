@@ -1,2 +1,36 @@
-# API ROUTES
---------------------
+# API Routes
+- ## Users
+   - `/users`
+     - **POST** create a new user
+   - `/users/:id`
+     - **GET** user profile
+     - **PATCH** edit user information
+     - **DELETE** delete a user
+- ## Search
+    - `/search`
+      - **GET** a list of items
+    - `/search/tags`
+      -  **GET** a list of items based on the tags
+ - ## Items
+     - `/items`
+       - **GET** a list of items
+       - **POST** create a new item
+    - `/items/:id`
+        - **GET** a single item
+        - **PATCH** edit an item listing
+        - **DELETE** delete a listing
+    - `/items/:id/reviews`
+        - **GET** a list of all reviews for a single item
+    - `/items/reviews/:id`
+        - **GET** A single review
+        - **PATCH** edit a single review
+        - **DELETE** a single review
+    - `/items/recommends`
+        - **GET** a list of recommended items
+  - ## Cart
+    - `/cart`
+      - **POST** add a new item to the cart
+    -  `/cart/:id`
+       -  **GET** all items in a cart
+       - **PATCH** edit item in the cart(qty)
+       -  **DELETE** delete item in the cart
