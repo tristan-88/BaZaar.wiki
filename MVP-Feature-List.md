@@ -10,7 +10,7 @@
 ### 3. Product Listings
   * Browser and Register users will have the ability to `see the listing` of the most recent products.
   * When `clicking` on specific product they can `see ` further details, regarding those products.
-  * Register users will have the ability to `create a store` and up load items to sell and add it on the `product listing`
+  * Register users will have the ability to `create a store` and up `load items to sell` and add it on the `product listing`
 
   
 ### 4. Shopping Cart
