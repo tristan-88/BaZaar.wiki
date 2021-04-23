@@ -10,6 +10,8 @@
 ### 3. Product Listings
   * Browser and Register users will have the ability to `see the listing` of the most recent products.
   * When `clicking` on specific product they can `see ` further details, regarding those products.
+  * Register users will have the ability to `create a store` and up load items to sell and add it on the `product listing`
+
   
 ### 4. Shopping Cart
   * Register users will have the ability to `add products` on their personal local carts.
@@ -25,6 +27,7 @@
 ### 6. Basic Search
   * Users will be able to use the `search` function to look for an item or items corresponding to the typed letter or word.
   * It can be done on the `Nav bar` with a `Search Bar`
+
  
 ****
 
@@ -35,5 +38,3 @@
 ### Bonus 2: Favorites
 
 ### Bonus 3: Extended Search
-
-### Bonus 4: User Store Fronts
