@@ -36,7 +36,7 @@
 - Items
 - Payment
 - Checkout
-- Payment Form
+- Cart Total
 
 # Profile
 - Search Bar
@@ -44,3 +44,7 @@
 - Profile Picture
 - Favorites
 - Footer
+
+# Order Submit Form
+- User Shipping Information 
+- User Credit Card Information 
