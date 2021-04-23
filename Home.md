@@ -9,8 +9,8 @@
 
 [Database Schema](https://github.com/tristan-88/disChord/wiki/Database-Schema)
 
-[Backend-Routes](https://github.com/tristan-88/disChord/wiki/Backend-Routes)
+[Backend Routes](https://github.com/tristan-88/disChord/wiki/Backend-Routes)
 
-[API Documentation](https://github.com/tristan-88/disChord/wiki/Api-Routes)
+[API Routes](https://github.com/tristan-88/disChord/wiki/Api-Routes)
 
 [User Stories](https://github.com/tristan-88/disChord/wiki/User-Stories)
