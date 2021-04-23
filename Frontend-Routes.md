@@ -8,7 +8,7 @@
 - Footer
 
 
-# Category Browsing
+# Search Page
 - Search Bar
 - Items
     - Photo
@@ -16,14 +16,14 @@
     - Rating
     - Shop
 - Sort By
-- Item paramaters
+- Item Parameters
 - Footer
 
 # Item Page
 - Search Bar
 - Photos
 - Tags
-- Item deatails
+- Item Details
     - Size
     - Price
     - Color
