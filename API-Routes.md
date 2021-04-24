@@ -7,8 +7,10 @@
      - **PATCH** edit user information
      - **DELETE** delete a user
 - ## Search
-    - `/search/tags`
-      -  **GET** a list of items based on the tags
+    - `/search/productName`
+      - **GET** a single product based on the name of the product you search
+    - `/search/tag`
+      -  **GET** a list of items associated with that tag name
  - ## Items
      - `/items`
        - **GET** a list of items
