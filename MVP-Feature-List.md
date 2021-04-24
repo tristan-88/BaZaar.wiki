@@ -40,3 +40,5 @@
 ### Bonus 3: Extended Search
 
 ### Bonus 4: Review Ratings
+
+### Bonus 5: Dark Mode
