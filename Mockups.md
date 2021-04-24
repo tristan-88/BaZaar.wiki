@@ -14,3 +14,9 @@
 
 # Single Product Page
 ![Single item](https://github.com/Drewthurm21/portfolio/blob/main/images/BaZaarSingleItemPage.jpg?raw=true)
+
+
+
+
+# Favorites Page
+![Favorites page](https://github.com/tristan-88/BaZaar/blob/main/assets/Favorites.PNG)
