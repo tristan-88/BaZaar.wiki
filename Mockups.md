@@ -18,5 +18,13 @@
 
 
 
+
 # Favorites Page
 ![Favorites page](https://github.com/tristan-88/BaZaar/blob/main/assets/Favorites.PNG)
+
+
+
+
+
+# User Form
+![User Form](https://github.com/tristan-88/BaZaar/blob/main/assets/UserFrom.PNG)
