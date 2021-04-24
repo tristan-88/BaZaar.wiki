@@ -7,8 +7,6 @@
      - **PATCH** edit user information
      - **DELETE** delete a user
 - ## Search
-    - `/search`
-      - **GET** a list of items
     - `/search/tags`
       -  **GET** a list of items based on the tags
  - ## Items
