@@ -42,3 +42,5 @@
 ### Bonus 4: Review Ratings
 
 ### Bonus 5: Dark Mode
+
+### Bonus 6: Store Reviews
