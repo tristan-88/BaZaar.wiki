@@ -11,12 +11,12 @@
       - **GET** a single product based on the name of the product you search
     - `/search/tag`
       -  **GET** a list of items associated with that tag name
- - ## Items
-     - `/items`
-       - **GET** a list of items
-       - **POST** create a new item
-    - `/items/:id`
-        - **GET** a single item
+ - ## Products
+     - `/products`
+       - **GET** a list of products
+       - **POST** create a new product
+    - `/product/:id`
+        - **GET** a single product
         - **PATCH** edit an item listing
         - **DELETE** delete a listing
     - `/items/:id/reviews`
