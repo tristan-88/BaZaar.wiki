@@ -1,3 +1,10 @@
+# Cart
+- Search Bar
+- Items
+- Payment
+- Checkout
+- Cart Total
+
 # Home Page
 - Search Bar
 - Recommendations
@@ -6,6 +13,19 @@
 - Cart
 - About
 - Footer
+
+# Item Page
+- Search Bar
+- Photos
+- Tags
+- Item Details
+    - Size
+    - Price
+    - Color
+    - Etc..
+- Add to Cart
+- Reviews
+
 
 
 # Search Page
@@ -31,12 +51,9 @@
 - Add to Cart
 - Reviews
 
-# Cart
-- Search Bar
-- Items
-- Payment
-- Checkout
-- Cart Total
+# Order Submit Form
+- User Shipping Information 
+- User Credit Card Information 
 
 # Profile
 - Search Bar
@@ -45,6 +62,3 @@
 - Favorites
 - Footer
 
-# Order Submit Form
-- User Shipping Information 
-- User Credit Card Information 
