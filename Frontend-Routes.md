@@ -38,17 +38,6 @@
 - Add to Cart
 - Reviews
 
-# Search Page
-- Search Bar
-- Items
-    - Photo
-    - Price
-    - Rating
-    - Shop
-- Sort By
-- Item Parameters
-- Footer
-
 # Order Submit Form
 - User Shipping Information 
 - User Credit Card Information 
@@ -60,3 +49,13 @@
 - Favorites
 - Footer
 
+# Search Page
+- Search Bar
+- Items
+    - Photo
+    - Price
+    - Rating
+    - Shop
+- Sort By
+- Item Parameters
+- Footer
