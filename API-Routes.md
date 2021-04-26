@@ -52,4 +52,5 @@
      - **DELETE**a user
    - `/users/:id/favorites`
      - **GET** all favorited products by user id
+   - `/users/:id/favorites/:id
      - **DELETE** a favorited product by user id
