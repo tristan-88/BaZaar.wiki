@@ -1,19 +1,13 @@
 # API Routes
-- ## Users
-   - `/users`
-     - **POST** create a new user
-   - `/users/:id`
-     - **GET** user profile
-     - **PATCH** user information
-     - **DELETE**a user
-   - `/users/:id/favorites`
-     - **GET** all favorited products by user id
-     - **DELETE** a favorited product by user id
-- ## Search
-    - `/search/productName`
-      - **GET** a single product based on the name of the product you search
-    - `/search/tag`
-      -  **GET** a list of items associated with that tag name
+
+- ## Cart
+    - `/carts`
+      - **POST** create a new cart
+    -  `/cart/:id`
+       -  **GET** all items in a cart
+       - **PATCH** item in the cart(qty)
+       -  **DELETE** item in the cart
+
  - ## Products
      - `/products`
        - **GET** a list of products
@@ -37,14 +31,25 @@
         - **GET** all orders by a user
     - `/orders/stores/:id`
         - **GET** all orders by a store
-- ## Cart
-    - `/carts`
-      - **POST** create a new cart
-    -  `/cart/:id`
-       -  **GET** all items in a cart
-       - **PATCH** item in the cart(qty)
-       -  **DELETE** item in the cart
+
+- ## Search
+    - `/search/productName`
+      - **GET** a single product based on the name of the product you search
+    - `/search/tag`
+      -  **GET** a list of items associated with that tag name
+
 
 - ## Store
   - `/stores/:id`
     - **GET** store
+
+- ## Users
+   - `/users`
+     - **POST** create a new user
+   - `/users/:id`
+     - **GET** user profile
+     - **PATCH** user information
+     - **DELETE**a user
+   - `/users/:id/favorites`
+     - **GET** all favorited products by user id
+     - **DELETE** a favorited product by user id
