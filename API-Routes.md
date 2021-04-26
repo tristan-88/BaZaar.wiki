@@ -4,8 +4,11 @@
      - **POST** create a new user
    - `/users/:id`
      - **GET** user profile
-     - **PATCH** edit user information
-     - **DELETE** delete a user
+     - **PATCH** user information
+     - **DELETE**a user
+   - `/users/:id/favorites`
+     - **GET** all favorited products by user id
+     - **DELETE** a favorited product by user id
 - ## Search
     - `/search/productName`
       - **GET** a single product based on the name of the product you search
@@ -15,22 +18,33 @@
      - `/products`
        - **GET** a list of products
        - **POST** create a new product
-    - `/product/:id`
+    - `/products/:id`
         - **GET** a single product
-        - **PATCH** edit an item listing
-        - **DELETE** delete a listing
-    - `/items/:id/reviews`
-        - **GET** a list of all reviews for a single item
-    - `/items/reviews/:id`
-        - **GET** A single review
-        - **PATCH** edit a single review
-        - **DELETE** a single review
-    - `/items/recommends`
-        - **GET** a list of recommended items
-  - ## Cart
-    - `/cart`
-      - **POST** add a new item to the cart
+        - **PATCH** an item listing
+        - **DELETE** a listing
+    -`/products/:id/reviews`
+        - **GET** all reviews on a product by its id
+        - **DELETE** a review
+    - `/products/:id/photos`
+        - **GET** all photos
+    - `/products/:id/photos/:id`
+        - **DELETE** a photo
+
+- ##  Orders
+    - `/orders`
+        - **POST** create new order
+    - `/orders/users/:id`
+        - **GET** all orders by a user
+    - `/orders/stores/:id`
+        - **GET** all orders by a store
+- ## Cart
+    - `/carts`
+      - **POST** create a new cart
     -  `/cart/:id`
        -  **GET** all items in a cart
-       - **PATCH** edit item in the cart(qty)
-       -  **DELETE** delete item in the cart
+       - **PATCH** item in the cart(qty)
+       -  **DELETE** item in the cart
+
+- ## Store
+  - `/stores/:id`
+    - **GET** store
