@@ -42,7 +42,7 @@
 - ## Store
   - `/stores/`
     - **GET** all stores
-  - `/stores/:id'
+  - `/stores/:id`
     - **GET** a single store
   - `/stores/:id/products`
     - **GET** all products in a single store
