@@ -40,8 +40,12 @@
 
 
 - ## Store
-  - `/stores/:id`
-    - **GET** store
+  - `/stores/`
+    - **GET** all stores
+  - `/stores/:id'
+    - **GET** a single store
+  - `/stores/:id/products`
+    - **GET** all products in a single store
 
 - ## Users
    - `/users`
