@@ -18,12 +18,8 @@
 ![Single item](https://github.com/Drewthurm21/portfolio/blob/main/images/BaZaarSingleItemPage.jpg?raw=true)
 
 
-# Cart (modal)
+# Cart Items
 ![Cart](https://github.com/Drewthurm21/portfolio/blob/main/images/BaZaarCart.jpg?raw=true)
-
-
-# Complete Order (modal)
-![Cart](https://github.com/Drewthurm21/portfolio/blob/main/images/BaZaarOrderForm.jpg?raw=true)
 
 
 # User Signup Form
