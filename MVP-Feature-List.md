@@ -17,7 +17,6 @@
   * Register users will have the ability to `add products` on their personal local carts.
   * Users will be able to `increment or decrement` quantity of those products in the cart.
   * Users will be able to `delete items` that had added in the cart.
-  * Users will be able to `check out` and buy the items that they have in the cart.
 
 ### 5.Reviews
   * Users will be `add a review` on a product(s) in their corresponding item page.
