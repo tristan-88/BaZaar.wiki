@@ -33,14 +33,6 @@
 
 ## Bonus Features
 
-### Bonus 1: Categories
+### Bonus 1: Categories ✔
 
-### Bonus 2: Favorites
-
-### Bonus 3: Extended Search
-
-### Bonus 4: Review Ratings
-
-### Bonus 5: Dark Mode
-
-### Bonus 6: Store Reviews
+### Bonus 2: Improve Categories to Tags ✔
