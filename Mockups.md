@@ -18,9 +18,5 @@
 ![Single item](https://github.com/Drewthurm21/portfolio/blob/main/images/BaZaarSingleItemPage.jpg?raw=true)
 
 
-# Cart Items
-![Cart](https://github.com/Drewthurm21/portfolio/blob/main/images/BaZaarCart.jpg?raw=true)
-
-
 # User Signup Form
 ![User Form](https://github.com/tristan-88/BaZaar/blob/main/assets/UserFrom.PNG)
