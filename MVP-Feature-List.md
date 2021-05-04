@@ -7,31 +7,38 @@
   * Guests will have the ability to use a `Demo` feature to login and access all normal functionality of a registered user.
   * Will prompt guests to login or create an account if they attempt to post or answer questions. 
 
-### 3. Product Listings
-  * Browser and Register users will have the ability to `see the listing` of the most recent products.
-  * When `clicking` on specific product they can `see ` further details, regarding those products.
-  * Register users will have the ability to `create a store` and up `load items to sell` and add it on the `product listing`
+### 3. Animal Listing
+  * Register users will have the ability to `Endangered Animal List`.
+  * When `clicking` on specific Animal they will be directed to Single Animal Page.
 
-  
-### 4. Shopping Cart
-  * Register users will have the ability to `add products` on their personal local carts.
-  * Users will be able to `increment or decrement` quantity of those products in the cart.
-  * Users will be able to `delete items` that had added in the cart.
 
-### 5.Reviews
-  * Users will be `add a review` on a product(s) in their corresponding item page.
-  * Users will be able to `Edit or Delete` their own reviews.
-  * Users will be able to `see other people reviews` in their corresponding item pages.
+### 4. Single Animal Page
+  * Register users will have the ability to get the direction via `google map ` to the closest `Zoo/Aquarium/Conservation` to their location to see the current featured animal.
+  * User can go to `Organization Links` to possibly donate or learn about the efforts in preserving these animals.
+  * User can go to `Educator Links` to see influencer/educator content about these animals.  
 
-### 6. Basic Search
-  * Users will be able to use the `search` function to look for an item or items corresponding to the typed letter or word.
-  * It can be done on the `Nav bar` with a `Search Bar`
+### 5. Comment
+  * Users will be `add a comment` on a Single Animal page about that animal.
+  * Users will be able to `Edit or Delete` their own comments.
+  * Users will be able to `see other people comments` in their corresponding Single Animal Page.
+
+### 6. Favorite
+  * Users will be able to go to Main Page/Single Animal Page to `favorite` an Animal(s).
+  * User will be able to removed their favorited animal(s) from their own personal list in User Page.
+  * User will be able to like educators as well and have them be added in their Favorite Educator List.
+  * User will ability to remove previous favorited educator from their Favorite Educator List.
+
+
 
  
 ****
 
 ## Bonus Features
 
-### Bonus 1: Categories ✔
+### Bonus 1: Filter Animals by Species Type ✔
 
-### Bonus 2: Improve Categories to Tags ✔
+### Bonus 2: Search ✔
+
+### Bonus 3: Events Page ✔
+
+### Bonus 4: More precise and dynamic google mapping location feature ✔
