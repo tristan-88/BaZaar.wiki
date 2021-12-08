@@ -1,60 +1,66 @@
-# API Routes
+# MetaHub
 
-- ## Cart
-    - `/carts`
-      - **POST** create a new cart
-    -  `/cart/:id`
-       -  **GET** all items in a cart
-       - **PATCH** item in the cart(qty)
-       -  **DELETE** item in the cart
+## Routes 
+### ***Users***
+`/users`
+-	**POST**
+	-	create a new `user`
+	
+`/users/:id`
+-	**GET**
+	-	`User` profile
+		- *If* the the `user` ***is*** logged-in	retrieve account information.
+			- *If* the `user` is ***not*** logged-in display modal to sign-in or register.   
+-	**PATCH**
+	-	`Users` are allowed to edit their profile information.
 
- - ## Products
-     - `/products`
-       - **GET** a list of products
-       - **POST** create a new product
-    - `/products/:id`
-        - **GET** a single product
-        - **PATCH** an item listing
-        - **DELETE** a listing
-    -`/products/:id/reviews`
-        - **GET** all reviews on a product by its id
-        - **DELETE** a review
-    - `/products/:id/photos`
-        - **GET** all photos
-    - `/products/:id/photos/:id`
-        - **DELETE** a photo
+- **DELETE** 
+	- Allows *a* `user` to delete their profile.
+		- *Potentially deactivation as well*
+		- ** Deleting will not remove a `users` `requests` or `like` history
+		- 
+`/users/:id/requests`
+- **GET**
+	-	Will allow `users` to see all of their published requests
+		-	Landing page will have filters & pagination.
 
-- ##  Orders
-    - `/orders`
-        - **POST** create new order
-    - `/orders/users/:id`
-        - **GET** all orders by a user
-    - `/orders/stores/:id`
-        - **GET** all orders by a store
+`/users/:id/likes`
+-	**GET** 
+	-	Will allow `users` to see all of their liked posts/ideas.
+		-	Landing page will be the same as `/requests` 
+- **POST** 
+	- Will allow `users` to *like* a request
+		- frontend will be something simple like a thumb up or +1.
+		- 
+`/users/:id/likes/:id`
+- **DELETE**
+	- Will allow `users` to remove their like.
+		- Again will be something relatively simple like thumb down or +1
+			- **Likes** can not go below zero.
+### ***Requests***
+`/requests`
+-	**GET** 
+	-	Will retrieve all requests in the database.
+		-	Will implement pagination 
+		-	Will implement filtering `Not sure at this time how`.
+- **POST**
+	- Will create a new request in the database.
+		- Modal form?
 
-- ## Search
-    - `/search/productName`
-      - **GET** a single product based on the name of the product you search
-    - `/search/tag`
-      -  **GET** a list of items associated with that tag name
+`/requests/:id`
+-	**GET**
+	-	Get a single request based on its id 
+- **PATCH**
+	- Allowing editing ?*
+	### ** No deletion 
 
+### ***Search***
+`/search/string(user)`
+-	Allow a `user` to search the site for another `users` profile.
+	-	Users profile will be its own page. Still deciding on what will be shown.
+	-	
+`/search/requests` 
+-	Allow a `user` to search the database for requests.
+-	
+**Probably a better way to do this. Likely to change
 
-- ## Store
-  - `/stores/`
-    - **GET** all stores
-  - `/stores/:id`
-    - **GET** a single store
-  - `/stores/:id/products`
-    - **GET** all products in a single store
-
-- ## Users
-   - `/users`
-     - **POST** create a new user
-   - `/users/:id`
-     - **GET** user profile
-     - **PATCH** user information
-     - **DELETE**a user
-   - `/users/:id/favorites`
-     - **GET** all favorited products by user id
-   - `/users/:id/favorites/:id`
-     - **DELETE** a favorited product by user id
